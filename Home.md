@@ -17,4 +17,4 @@
 
 <br>
 
-**Toutes les requêtes seront schedulées tous les jours.**
+**Les mises à jour de référentiel seront programmées toutes les minutes.**
