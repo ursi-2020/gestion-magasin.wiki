@@ -5,7 +5,7 @@
 * Nous voulons persister le référentiel produit dans notre base de donnée.
 * Nous voulons pouvoir afficher l'ensemble des données du référentiel produit que nous avons sauvegarder, sur la page de notre application.
 * Nous voulons pouvoir mettre à jour le référentiel produit depuis Catalogue.
-* Nous voulons pouvoir envoyer le référentiel produit à l'appli Caisse en appelant le web service: `api/products`.
+* Nous voulons pouvoir envoyer le référentiel produit à l'appli Caisse en exposant le web service: `/products`.
 
 <br>
 
@@ -13,7 +13,7 @@
 * Nous voulons persister le référentiel client dans notre base de donnée.
 * Nous voulons pouvoir afficher l'ensemble des données du référentiel client que nous avons sauvegarder, sur la page de notre application.
 * Nous voulons pouvoir mettre à jour le référentiel client depuis Catalogue.
-* Nous voulons pouvoir envoyer le référentiel client à l'appli Caisse en appelant le web service: `api/customers`.
+* Nous voulons pouvoir envoyer le référentiel client à l'appli Caisse en exposant le web service: `/customers`.
 
 <br>
 
